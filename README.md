@@ -1,8 +1,9 @@
+ 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:123B60,100:06B6D4&text=Harshith%20P&fontColor=ffffff&fontSize=56&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Game%20Developer&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:123B60,100:06B6D4&text=Harshith%20P&fontColor=ffffff&fontSize=56&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%7C%20iGaming%20%7C%20Software%20Development&descAlignY=58"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+real-world+web+applications;Creating+interactive+browser+games;Engineering+reliable+backend+systems;Learning+something+new+every+day)](https://github.com/9harshithp)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=850&lines=Building+reliable+backend+systems;Developing+scalable+REST+APIs;Exploring+iGaming+and+game+engine+development;Creating+practical+full-stack+applications;Learning+and+improving+every+day)](https://github.com/9harshithp)
 
 ![Profile views](https://komarev.com/ghpvc/?username=9harshithp&style=for-the-badge&color=0891b2)
 [![GitHub](https://img.shields.io/badge/GitHub-9harshithp-181717?style=for-the-badge&logo=github)](https://github.com/9harshithp)
@@ -11,37 +12,45 @@
 
 ---
 
-# 👋 Hi, I'm Harshith
+# 👋 Hi, I'm Harshith P
 
-I'm a developer who enjoys building practical full-stack applications, interactive games, and reliable backend services. I like taking an idea from its first prototype to a deployed application, focusing on:
+**Solution Engineer at GammaStack | Backend Engineering | iGaming Technology**
 
-- ⚡ Performance and responsiveness
-- 🔐 Secure authentication and reliable APIs
-- 🗄️ Efficient database design
-- 🎮 Engaging interactive experiences
-- 🧪 Testing, deployment and continuous improvement
+I'm a Computer Science Engineer passionate about backend development, scalable software systems, and interactive applications.
 
-> **Create with purpose. Improve with every commit.**
+I enjoy understanding how systems work behind the scenes, solving engineering challenges, and turning ideas into practical software.
+
+My areas of interest include:
+
+- ⚙️ Backend development and server-side engineering
+- 🔌 REST API development and integration
+- 🗄️ Database design and optimization
+- 🎰 iGaming technologies and game engine development
+- 🧪 Software testing, debugging and reliability
+- ☁️ Cloud technologies and deployment
+
+> **Build with purpose. Engineer for reliability. Improve continuously.**
 
 ---
 
 # ⚡ How I Approach Engineering
 
-| 🏗️ Build | 🎨 Design | ⚙️ Optimize | 📚 Learn |
+| ⚙️ Engineer | 🏗️ Build | 🔍 Optimize | 📚 Learn |
 | :---: | :---: | :---: | :---: |
-| Develop reliable APIs and full-stack applications. | Create responsive interfaces and interactive experiences. | Improve performance, database operations and application reliability. | Explore new technologies through hands-on projects. |
+| Understand system architecture and requirements. | Develop reliable APIs and applications. | Improve performance and database operations. | Explore technologies through practical implementation. |
 
 # 🚀 Current Focus
 
-| Area | Technologies & interests |
+| Area | Technologies & Interests |
 | :--- | :--- |
-| 🌐 Full-stack development | React, JavaScript, HTML, CSS |
-| ⚙️ Backend engineering | Node.js, Express, REST APIs |
-| 🗄️ Databases | MySQL, TiDB |
-| 🎮 Game development | PixiJS, browser games, interactive mechanics |
-| ☁️ Deployment | Vercel, Render, GitHub Actions |
-| 🧪 Quality & observability | Playwright, Lighthouse, Sentry, UptimeRobot |
-| 📚 Exploring | System design, scalable architecture, application security |
+| ⚙️ Backend Engineering | Node.js, JavaScript, Express.js |
+| 🔌 API Development | REST APIs, Authentication, Authorization |
+| 🗄️ Databases | PostgreSQL, MySQL, SQL |
+| 🎰 iGaming Engineering | Game engines, game configurations, simulation, RTP analysis |
+| 🌐 Frontend Development | React.js, HTML, CSS |
+| 🐳 Development Tools | Docker, Git, GitLab, Postman |
+| ☁️ Cloud Technologies | AWS, Google Cloud, Firebase |
+| 📚 Exploring | System design, scalable architecture, application reliability |
 
 ---
 
@@ -49,22 +58,21 @@ I'm a developer who enjoys building practical full-stack applications, interacti
 
 <div align="center">
 
-### Frontend
+### Backend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite&theme=dark" alt="Frontend technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,js,java,spring&theme=dark" alt="Backend technologies"/>
 
-### Backend & Database
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql&theme=dark" alt="Backend technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark" alt="Frontend technologies"/>
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="Database technologies"/>
 
 ### Development & Deployment
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark" alt="Development tools"/>
-
-![PixiJS](https://img.shields.io/badge/PixiJS-E91E63?style=for-the-badge)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,docker,vercel,aws,firebase&theme=dark" alt="Development tools"/>
 
 </div>
 
@@ -77,13 +85,13 @@ I'm a developer who enjoys building practical full-stack applications, interacti
 
 A full-stack web application designed to simplify community cooking and service bookings.
 
-**Key features**
+**Key Features**
 
 - User authentication and booking management
 - Transaction-safe booking and cancellation
 - Recurring sessions
 - Responsive user interface
-- Production monitoring and automated testing
+- Automated testing and production monitoring
 - Cloud-hosted frontend, API and database
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
@@ -96,15 +104,25 @@ A full-stack web application designed to simplify community cooking and service 
 
 ---
 
-## 🎮 Browser Game Development
+## 🔎 BugLens – Defect Quality Checker
 
-Developing interactive 2D browser games with real-time rendering, responsive controls, physics-inspired movement, obstacle mechanics and polished gameplay.
+A software project focused on defect analysis and quality checking.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PixiJS](https://img.shields.io/badge/PixiJS-E91E63?style=flat-square)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+[![Source Code](https://img.shields.io/badge/Explore_BugLens-181717?style=for-the-badge&logo=github)](https://github.com/9harshithp/BugLens-Defect-Quality-Checker)
 
-[Explore my repositories →](https://github.com/9harshithp?tab=repositories)
+---
+
+## 🎮 Game Development
+
+Exploring interactive browser-based games and game development concepts, including:
+
+- Real-time rendering
+- Game mechanics and interactions
+- Responsive controls
+- Game logic and performance
+- Interactive user experiences
+
+[![Explore Repositories](https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github)](https://github.com/9harshithp?tab=repositories)
 
 ---
 
@@ -137,9 +155,9 @@ Developing interactive 2D browser games with real-time rendering, responsive con
 
 ```mermaid
 flowchart TD
-    A["💡 Idea & Research"] --> B["📋 Plan & Design"]
+    A["💡 Understand Requirements"] --> B["📋 Plan & Design"]
     B --> C["💻 Develop"]
-    C --> D["🧪 Test"]
+    C --> D["🧪 Test & Debug"]
     D --> E["🚀 Deploy"]
     E --> F["📈 Monitor & Improve"]
     F --> C
@@ -157,16 +175,15 @@ flowchart TD
 
 <div align="center">
 
-Interested in full-stack development, backend engineering, game development and collaborative projects.
+Interested in backend engineering, iGaming technology, software development and collaborative projects.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/9harshithp)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Harshith_P-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshithp914)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshithp914@gmail.com)
-[![SocietyCook](https://img.shields.io/badge/Explore_SocietyCook-0891B2?style=for-the-badge&logo=vercel)](https://societycook.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0891B2?style=for-the-badge&logo=vercel)](https://portfolio-bay-three-10.vercel.app/)
 
 ### Thanks for stopping by! ⭐
 
-*Every project is a chance to build something better.*
+*Every project is an opportunity to learn, build and improve.*
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0D1117,50:123B60,100:06B6D4"/>
 
